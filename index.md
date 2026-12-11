@@ -25,4 +25,5 @@ layout: default
 | 📁 [25.12.4](25.12.4) | | <time data-epoch="1778872348">2026-05-15T19:12:28Z</time> |
 | 📁 [25.12.5](25.12.5) | | <time data-epoch="1783041928">2026-07-03T01:25:28Z</time> |
 | 📁 [25.12.6](25.12.6) | | <time data-epoch="1796613914">2026-12-07T03:25:14Z</time> |
+| 📁 [packages-archive](packages-archive/) | | <time data-epoch="1796610402">2026-12-07T02:26:42Z</time> |
 
