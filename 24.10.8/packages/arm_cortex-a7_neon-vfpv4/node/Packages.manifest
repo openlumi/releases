@@ -1,0 +1,371 @@
+Package: node-bcrypt
+Version: 6.0.0-r1
+Depends: libc, node127
+Source: feeds/node/node-bcrypt
+SourceName: node-bcrypt
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.com/package/bcrypt
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 593920
+Filename: node-bcrypt_6.0.0-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 109378
+SHA256sum: 4468408d78eee0f7605e234c138f8b5790aa376e8463103e46d6394e326b4c2e
+Description:  A library to help you hash passwords. You can read about bcrypt in Wikipedia as well as in the following article: How To Safely Store A Password
+
+Package: node-bufferutil
+Version: 4.2.0-r1
+Depends: libc, node127
+Source: feeds/node/node-bufferutil
+SourceName: node-bufferutil
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.org/package/bufferutil
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 51200
+Filename: node-bufferutil_4.2.0-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 10745
+SHA256sum: 39d957db5388bedb8fbb902dc46da2d63520284f496c827f13c1fa26ee7b5bb3
+Description:  bufferutil is what makes ws fast. It provides some utilities to efficiently perform some operations such as masking and unmasking the data payload of WebSocket frames.
+
+Package: node-firmata
+Version: 2.3.0-r2
+Depends: libc, node127, node-serialport
+Source: feeds/node/node-firmata
+SourceName: node-firmata
+License: MIT
+LicenseFiles: readme.md
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.com/package/firmata
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 153600
+Filename: node-firmata_2.3.0-r2_arm_cortex-a7_neon-vfpv4.ipk
+Size: 31442
+SHA256sum: 0afdb2b9ab5252ca90667af9b32fce60740da22fa6e808867be960f20c89f457
+Description:  Firmata protocol implementation for programmatic interaction with Arduino and Arduino compatible development boards
+
+Package: node-hap-nodejs
+Version: 1.2.0-r1
+Depends: libc, node127, libopenssl3
+Source: feeds/node/node-hap-nodejs
+SourceName: node-hap-nodejs
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.org/package/hap-nodejs
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 9758720
+Filename: node-hap-nodejs_1.2.0-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 2058438
+SHA256sum: 4b7b3cb862e6af063e64d8a5a31e5b5aa060f6dd7c6d8726d94d40d721f48a67
+Description:  HAP-NodeJS is a Node.js implementation of HomeKit Accessory Server
+
+Package: node-johnny-five
+Version: 2.1.0-r1
+Depends: libc, node127, node-firmata, node-serialport
+Source: feeds/node/node-johnny-five
+SourceName: node-johnny-five
+License: MIT
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.org/package/johnny-five
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 1372160
+Filename: node-johnny-five_2.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 472973
+SHA256sum: 6bea724e67ab85f8967682d53d3cf3358934cfca6e52b399f98378942e5e373c
+Description:  The JavaScript Robotics and Hardware Programming Framework
+
+Package: node-mdns
+Version: 2.7.2-r7
+Depends: libc, node127, mdnsd
+Source: feeds/node/node-mdns
+SourceName: node-mdns
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.org/package/mdns
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 798720
+Filename: node-mdns_2.7.2-r7_arm_cortex-a7_neon-vfpv4.ipk
+Size: 146367
+SHA256sum: 74520486aea3049b64c208465e837a1c75757908160f2880fc6324653d10c0a8
+Description:  mdns adds multicast DNS service discovery, also known as zeroconf or bonjour to Node.js. It provides an object based interface to announce and browse services on the local network
+
+Package: node-mqtt
+Version: 5.16.1-r1
+Depends: libc, node127, node-ws
+Source: feeds/node/node-mqtt
+SourceName: node-mqtt
+License: MIT
+LicenseFiles: LICENSE.md
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.org/package/mqtt
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 9553920
+Filename: node-mqtt_5.16.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 1736042
+SHA256sum: 0da4c19e9106f2fc0227a023e4045163d389c9b6cf44d4d1be3e4cacd59d3309
+Description:  MQTT.js is a client library for the MQTT protocol, written in JavaScript for node.js and the browser
+
+Package: node-npm
+Version: 22.23.5-r1
+Depends: libc, node127
+Source: feeds/node/node
+SourceName: node
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.com/
+CPE-ID: cpe:/a:nodejs:node.js
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 10434560
+Filename: node-npm_22.23.5-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 2312189
+SHA256sum: b9423cdeb0665efae426bf6560f1a30c97cfa36ea2943188f94105f7a9cab049
+Description:  NPM is the package manager for NodeJS
+
+Package: node-red-contrib-gpio
+Version: 0.51.0-r3
+Depends: libc, node127, node-red, node-johnny-five, node-mqtt
+Source: feeds/node/node-red-contrib-gpio
+SourceName: node-red-contrib-gpio
+License: MIT
+LicenseFiles: License.md
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://flows.nodered.org/node/node-red-contrib-gpio
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 3532800
+Filename: node-red-contrib-gpio_0.51.0-r3_arm_cortex-a7_neon-vfpv4.ipk
+Size: 629042
+SHA256sum: 45683083e04683926231dae2508402da12fe79bcdc939b2838a14b781d4be947
+Description:  A set of input and output nodes for controlling General Purpose Input and Outputs (GPIOs) though the use of johnny-five I/O Plugins as well as running johnny-five scripts!
+
+Package: node-red-contrib-homekit-bridged
+Version: 1.7.3-r1
+Depends: libc, node127, node-red, node-hap-nodejs
+Source: feeds/node/node-red-contrib-homekit-bridged
+SourceName: node-red-contrib-homekit-bridged
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://flows.nodered.org/node/node-red-contrib-homekit-bridged
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 1126400
+Filename: node-red-contrib-homekit-bridged_1.7.3-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 171653
+SHA256sum: 13c5687e26c1428807a4ed15e35a2d3e27348eda19709910b4b6f99b785d64f0
+Description:  node-red-contrib-homekit-bridged (aka NRCHKB) is a Node-RED nodes pack to simulate Apple HomeKit devices.
+
+Package: node-red-dashboard
+Version: 3.6.6-r1
+Depends: libc, node127, node-red
+Source: feeds/node/node-red-dashboard
+SourceName: node-red-dashboard
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://flows.nodered.org/node/node-red-dashboard
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 12953600
+Filename: node-red-dashboard_3.6.6-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 3250786
+SHA256sum: ef1907813f0ec55fa548a2976fd0f7d6b3e6eb901727e5643c7a76603031d306
+Description:  This module provides a set of nodes in Node-RED to quickly create a live data dashboard.a
+
+Package: node-red-node-discovery
+Version: 0.0.23-r1
+Depends: libc, node127, node-red, node-mdns
+Source: feeds/node/node-red-node-discovery
+SourceName: node-red-node-discovery
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://flows.nodered.org/node/node-red-node-discovery
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 30720
+Filename: node-red-node-discovery_0.0.23-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 7507
+SHA256sum: d647d25c0863bc3900b0ee7d07d6db98e89d37ad312959c5089700f5b1a596d1
+Description:  A Node-RED node that uses Bonjour / Avahi to discover local network services such as iTunes libraries, printers, etc.
+
+Package: node-red-node-serialport
+Version: 2.0.3-r1
+Depends: libc, node127, node-red, node-serialport
+Source: feeds/node/node-red-node-serialport
+SourceName: node-red-node-serialport
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://flows.nodered.org/node/node-red-node-serialport
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 102400
+Filename: node-red-node-serialport_2.0.3-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 18281
+SHA256sum: d8c1f602645d25a89e73c6f554f80503bfe5e70770ab7a1de3f4396a2a66040b
+Description:  Node-RED nodes to talk to hardware serial ports.
+
+Package: node-red
+Version: 5.0.10-r1
+Depends: libc, node127, node-npm, node-bcrypt, node-bufferutil, node-utf-8-validate
+Source: feeds/node/node-red
+SourceName: node-red
+License: Apache-2.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://nodered.org/
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 91166720
+Filename: node-red_5.0.10-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 19824077
+SHA256sum: 05ee90aa6cc4639afd60e1218afca6035f5195062a9efbf4c99c272d64219068
+Description:  A visual tool for wiring the Internet of Things
+
+Package: node-serialport-bindings-cpp
+Version: 13.0.1-r2
+Depends: libc, node127
+Source: feeds/node/node-serialport-bindings-cpp
+SourceName: node-serialport-bindings-cpp
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.com/package/@serialport/bindings-cpp
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 716800
+Filename: node-serialport-bindings-cpp_13.0.1-r2_arm_cortex-a7_neon-vfpv4.ipk
+Size: 128763
+SHA256sum: 9b624c3d56babbcc301b2ebfdd8f9a2be86055a983b78ff0d6d7e9306dfb775d
+Description:  The Bindings provide a low level interface to work with your serialport. It is possible to use them alone but it's usually easier to use them with an interface.
+
+Package: node-serialport
+Version: 13.0.0-r1
+Depends: libc, node127, node-serialport-bindings-cpp
+Source: feeds/node/node-serialport
+SourceName: node-serialport
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.org/package/serialport
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 327680
+Filename: node-serialport_13.0.0-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 47322
+SHA256sum: 29413c59bdaa75b0488d33998ccbe88d13a2789f9264fdfb92c6996907fd4a39
+Description:  Node.js package to access serial ports. Welcome your robotic javascript overlords. Better yet, program them!
+
+Package: node-utf-8-validate
+Version: 6.1.0-r1
+Depends: libc, node127
+Source: feeds/node/node-utf-8-validate
+SourceName: node-utf-8-validate
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.org/package/utf-8-validate
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 61440
+Filename: node-utf-8-validate_6.1.0-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 13761
+SHA256sum: 46ed99149a7b31859e8c8de3ecf8acf580a83cb958d08e343b0835e8ee04dcda
+Description:  Check if a buffer contains valid UTF-8 encoded text
+
+Package: node-ws
+Version: 8.23.1-r1
+Depends: libc, node127, node-bufferutil, node-utf-8-validate
+Source: feeds/node/node-ws
+SourceName: node-ws
+License: MIT
+LicenseFiles: README.md
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://www.npmjs.org/package/ws
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 174080
+Filename: node-ws_8.23.1-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 37141
+SHA256sum: cc3fb7892eec979b94b6a3babc477791104d8172dcb6c5e5a916265238601c53
+Description:  Simple to use, blazing fast and thoroughly tested websocket client and server for Node.js
+
+Package: node-zigbee2mqtt
+Version: 2.14.3-r1
+Depends: libc, node127, node-bufferutil, node-utf-8-validate, node-serialport-bindings-cpp
+Source: feeds/node/node-zigbee2mqtt
+SourceName: node-zigbee2mqtt
+License: GPL-3.0
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://github.com/Koenkk/zigbee2mqtt
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 42270720
+Filename: node-zigbee2mqtt_2.14.3-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 11204357
+SHA256sum: 203cf3da3552a05954af899436ccebc11326a8a83b6b9f98cfe5a33d71b0085e
+Description:  Allows you to use your Zigbee devices without the vendor's bridge or gateway. It bridges events and allows you to control your Zigbee devices via MQTT. In this way you can integrate your Zigbee devices with whatever smart home infrastructure you are using.
+
+Package: node127
+Version: 22.23.5-r1
+Depends: libc, libstdcpp6, libopenssl3, zlib, libnghttp2-14, libcares, libatomic1
+Provides: node
+Source: feeds/node/node
+SourceName: node
+License: MIT
+LicenseFiles: LICENSE
+Section: lang
+SourceDateEpoch: 1796563233
+URL: https://nodejs.org/
+ABIVersion: 127
+CPE-ID: cpe:/a:nodejs:node.js
+Maintainer: Hirokazu MORIKAWA <morikw2@gmail.com>
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 49039360
+Filename: node127_22.23.5-r1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 17043468
+SHA256sum: 0f26c227df974c45a7d0e10cfe741ef8497766a98836b9d796d41f11043d1c7e
+Description:  Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.js uses
+ an event-driven, non-blocking I/O model that makes it lightweight and efficient. Node.js'
+ package ecosystem, npm, is the largest ecosystem of open source libraries in the world.
+ 
+ *** The following preparations must be made on the host side. ***
+ 1. gcc 12.2 or higher is required.
+ 2. To build a 32-bit target, gcc-multilib, g++-multilib are required.
+ 3. Requires libatomic package. (If necessary, install the 32-bit library at the same time.)
+ ex) sudo apt-get install gcc-multilib g++-multilib
+

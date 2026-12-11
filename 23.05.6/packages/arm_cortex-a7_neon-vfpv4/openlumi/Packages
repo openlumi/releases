@@ -1,0 +1,24 @@
+Package: lumimqtt
+Version: 1.0.22-1
+Depends: libc, kmod-hid, python3, python3-evdev, python3-pkg-resources, python3-logging, python3-asyncio, python3-openssl, python3-uuid, python3-aio-mqtt-mod
+License: GPL-3.0
+Section: openlumi
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 44529
+Filename: lumimqtt_1.0.22-1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 45467
+SHA256sum: f217dd7785d9699b37e05d666b57f2ad4049d9f2fdbec84351721f9bf9d71bba
+Description:  MQTT agent for Xiaomi Lumi gateway
+
+Package: python3-bluepy
+Version: 1.3.0-1
+Depends: libc, python3, glib2
+License: GPL-2.0
+Section: lang
+Architecture: arm_cortex-a7_neon-vfpv4
+Installed-Size: 330001
+Filename: python3-bluepy_1.3.0-1_arm_cortex-a7_neon-vfpv4.ipk
+Size: 329937
+SHA256sum: dfa5b8e1a411da1510596aa0cf20f412e4104ddd7a13ee9315c1322224a8f1ee
+Description:  Python interface to Bluetooth LE on Linux
+
